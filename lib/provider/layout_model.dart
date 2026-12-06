@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:multidevice/pages/page1.dart';
 
 class LayoutModel with ChangeNotifier {

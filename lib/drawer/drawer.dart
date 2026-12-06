@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:multidevice/helpers/windows_sizes.dart';
 import 'package:multidevice/pages/page1.dart';
 import 'package:multidevice/pages/page2.dart';
@@ -59,7 +59,11 @@ class _ItemsState extends State<Items> {
             ),
           ),
           trailing: isSelected
-              ? const Icon(Icons.arrow_forward_ios, size: 14, color: Colors.purple)
+              ? const Icon(
+                  Icons.arrow_forward_ios,
+                  size: 14,
+                  color: Colors.purple,
+                )
               : null,
           onTap: () {
             setState(() => _selectedIndex = i);
@@ -67,12 +71,16 @@ class _ItemsState extends State<Items> {
             if (getBreakpoint(MediaQuery.of(context).size.width) ==
                 WindowsBreakpoint.sm) {
               // En pantalla pequeña: navegación tradicional con stack
-              Navigator.push(context,
-                  MaterialPageRoute(builder: (context) => _items[i].page));
+              Navigator.push(
+                context,
+                MaterialPageRoute(builder: (context) => _items[i].page),
+              );
             } else {
               // En pantalla grande: reemplazamos el contenido de la columna derecha
-              final layoutModel =
-                  Provider.of<LayoutModel>(context, listen: false);
+              final layoutModel = Provider.of<LayoutModel>(
+                context,
+                listen: false,
+              );
               layoutModel.currentPage = _items[i].page;
             }
           },

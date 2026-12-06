@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:multidevice/helpers/windows_sizes.dart';
 import 'package:multidevice/layout/layout_lg.dart';
 import 'package:multidevice/layout/layout_sm.dart';
@@ -6,7 +6,8 @@ import 'package:multidevice/provider/layout_model.dart';
 import 'package:provider/provider.dart';
 
 void main() => runApp(
-    ChangeNotifierProvider(create: (_) => LayoutModel(), child: MyApp()));
+  ChangeNotifierProvider(create: (_) => LayoutModel(), child: MyApp()),
+);
 
 class MyApp extends StatelessWidget {
   @override

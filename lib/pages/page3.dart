@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class Page3 extends StatelessWidget {
   const Page3({super.key});
@@ -6,9 +6,7 @@ class Page3 extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(
-        title: const Text('Page 3'),
-      ),
+      appBar: AppBar(title: const Text('Page 3')),
       body: const Center(child: Text("Page 3")),
     );
   }
